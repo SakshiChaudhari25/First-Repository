@@ -1,0 +1,3 @@
+publci {
+    mul
+}
